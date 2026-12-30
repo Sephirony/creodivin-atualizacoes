@@ -1,0 +1,5 @@
+@echo off
+chcp 65001 >nul
+title Servidor Creodivin Online
+cd /d "%~dp0"
+powershell -NoProfile -ExecutionPolicy Bypass -File "sistema\atualizador.ps1" & call "sistema\hospedar_servidor.bat" & exit /b

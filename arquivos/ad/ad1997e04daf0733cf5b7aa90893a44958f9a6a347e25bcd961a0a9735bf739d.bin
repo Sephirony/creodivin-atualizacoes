@@ -1,0 +1,5 @@
+@echo off
+chcp 65001 >nul
+title Creodivin Online
+cd /d "%~dp0"
+powershell -NoProfile -ExecutionPolicy Bypass -File "sistema\atualizador.ps1" & start "" "jogo\index.html" & exit /b

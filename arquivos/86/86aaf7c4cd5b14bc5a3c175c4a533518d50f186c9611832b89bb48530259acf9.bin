@@ -1,0 +1,14 @@
+@echo off
+cd /d "%~dp0..\servidor"
+where node >nul 2>nul
+if errorlevel 1 (
+  echo.
+  echo Para hospedar e preciso ter o Node.js. Instale a versao LTS em https://nodejs.org e abra este arquivo de novo.
+  echo Para so jogar nao precisa: use o Jogar.bat.
+  pause
+  exit /b 1
+)
+echo.
+echo Quando o servidor abrir, entre por http://localhost:8787 neste computador.
+node servidor.js
+pause
