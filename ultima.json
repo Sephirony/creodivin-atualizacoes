@@ -1,12 +1,10 @@
 {
  "formato": 1,
- "versao": "1.0.5",
- "build": 6,
- "manifesto": "manifestos/1.0.5-6.json",
- "sha256": "3c57fe626f461bc9c352ffe36863efd3f8b34484d0d5bfba4b158978f946017f",
+ "versao": "1.0.6",
+ "build": 7,
+ "manifesto": "manifestos/1.0.6-7.json",
+ "sha256": "5727186475c7740c37cecef0001e55de66e54d06b16e50f6cecfbeb2ecbafa7c",
  "data": "2026-12-30",
- "novidades": [
-  "A missão Procurar Gabi agora mostra um passo de cada vez."
- ],
- "assinatura": "MIM50o8q8GJQDdHQWnrk2ely0uW8UG0cSmXGE1WQqfi3naAP89JutEkYLHN4535BZ9p6JpvUygIpyKmevUjHDg=="
+ "novidades": [],
+ "assinatura": "Ylb1m49yz7I9aA5xiqMx/7f7lBHI9AeR+Xw3fvnfysJQRka3g++JFx8EiRShpHhoNiIQr66EKtZ5I+D97WZODg=="
 }
