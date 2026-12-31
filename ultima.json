@@ -1,10 +1,10 @@
 {
  "formato": 1,
- "versao": "1.0.16",
- "build": 17,
- "manifesto": "manifestos/1.0.16-17.json",
- "sha256": "f615faa27fc2685cf2d7eca466c38f497d9b9f122e91db117cf14d9c02f1a13c",
+ "versao": "1.0.17",
+ "build": 18,
+ "manifesto": "manifestos/1.0.17-18.json",
+ "sha256": "bb2c880234f3efca0174881a56e3b10697800af9f52fb46331286c6084d07e27",
  "data": "2026-12-31",
  "novidades": [],
- "assinatura": "BU98oDwTf6LWxdxP1pldDS807wkfgd7bSE/GiRsV0xAKC8kBxSF7spn2KT4aG9rp+CrM5ZjRhazyThWaP6+uBQ=="
+ "assinatura": "7aMVimTdOPhnqVpx0plkOdOFPeQka+XGCq5Gaiw08wk3VYBOoGMklW4dFGhSq97Kct2Og8DSMtUo3M4yaK+ADA=="
 }
