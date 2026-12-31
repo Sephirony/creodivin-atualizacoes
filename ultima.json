@@ -1,13 +1,13 @@
 {
  "formato": 1,
- "versao": "1.0.21",
- "build": 22,
- "manifesto": "manifestos/1.0.21-22.json",
- "sha256": "0bafe700f241300a1de84d70c541c36683b9ec12b1bcb5f016a6074affc895e5",
+ "versao": "1.0.22",
+ "build": 23,
+ "manifesto": "manifestos/1.0.22-23.json",
+ "sha256": "4d4a444cf7ea5709d69557c649fcdc54dea85f73ae8c896cd943b25321f3e475",
  "data": "2026-12-31",
  "novidades": [
-  "Os mercados agora podem negociar as poções e os materiais novos.",
-  "Mudanças de bioma ao norte de Kratto."
+  "Ajuste de Spawns ao Sul de Kratto.",
+  "O mapa está pronto para receber áreas com novos biomas."
  ],
- "assinatura": "W9OyeHPCyum2l7axe+XSNbo+LxgoZktYJsahYVc8yRvPLpGstDA9HHlUudVcM7f1+2DKE43oJ8p7NnJaRzgrAA=="
+ "assinatura": "yKlU925MzfeSWPKxxZ+k7vNLQBCL0rJ/YNJ045Jzrha4JT7UI8qWT2KoFmeHseK5gtQzdLybuSy0vmCG5pJtAg=="
 }
