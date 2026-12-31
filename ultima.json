@@ -1,12 +1,12 @@
 {
  "formato": 1,
- "versao": "1.0.38",
- "build": 39,
- "manifesto": "manifestos/1.0.38-39.json",
- "sha256": "43ed647449849011e94ed4cfb74edb9f68e6f102f9a995df9c09267d89d0512d",
+ "versao": "1.0.39",
+ "build": 40,
+ "manifesto": "manifestos/1.0.39-40.json",
+ "sha256": "38d7580a84cba6a87aa5354ceac126eb807d5cf00a6b75cb79ed45d2cd20c170",
  "data": "2026-12-31",
  "novidades": [
-  "Objetivos das missões mais fáceis de ler: a quantidade aparece uma vez só, em destaque, como em \"Entregar Pederneira 0/1\"."
+  "Minimapa novo: coordenadas, horário e clima agora ficam numa placa presa a ele. Clique na placa para copiar as coordenadas."
  ],
- "assinatura": "9aCB/zT9+euwp6qxUmj7KLCGBXqjMHbw4+RBEXz41yiN72pkFl+FdN92w2BJ0ur5Yg+RiMjV0I1BPImppQ31Aw=="
+ "assinatura": "DIW+JzuVyzgt8gbjXSHWx8OGN7WHr4mqD8bVi11Ti1LK8rTx/4yHNnZ7LmFv/gFJQdyuDaehWqXN9/W+TiSBDQ=="
 }
