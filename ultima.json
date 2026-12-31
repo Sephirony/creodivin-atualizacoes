@@ -1,12 +1,12 @@
 {
  "formato": 1,
- "versao": "1.0.37",
- "build": 38,
- "manifesto": "manifestos/1.0.37-38.json",
- "sha256": "0fa9cd0fdcdf4fd18a5fa2ed9ff981bc493ce4c75f1d278b5224ac505ae1cbad",
+ "versao": "1.0.38",
+ "build": 39,
+ "manifesto": "manifestos/1.0.38-39.json",
+ "sha256": "43ed647449849011e94ed4cfb74edb9f68e6f102f9a995df9c09267d89d0512d",
  "data": "2026-12-31",
  "novidades": [
-  "Ajustes de Spawn e Atributos das Ratazanas."
+  "Objetivos das missões mais fáceis de ler: a quantidade aparece uma vez só, em destaque, como em \"Entregar Pederneira 0/1\"."
  ],
- "assinatura": "smjo+YQ8GzaOpJvtAA2vMOvr0eXIzakKcuDJG/YcFHYTt8Zbbt1cF7yW7uoaFVRMm0WFKhBsnrXQCrKc9+eSBQ=="
+ "assinatura": "9aCB/zT9+euwp6qxUmj7KLCGBXqjMHbw4+RBEXz41yiN72pkFl+FdN92w2BJ0ur5Yg+RiMjV0I1BPImppQ31Aw=="
 }
