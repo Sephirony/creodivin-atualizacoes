@@ -1,12 +1,10 @@
 {
  "formato": 1,
- "versao": "1.0.27",
- "build": 28,
- "manifesto": "manifestos/1.0.27-28.json",
- "sha256": "8e0b6ea4ad9f7fb1e617a9c0b206730b2944acb37fbf349e1477f077636db810",
+ "versao": "1.0.28",
+ "build": 29,
+ "manifesto": "manifestos/1.0.28-29.json",
+ "sha256": "ffdcc4e8bcdae1cb3db43f3e7c5c42ebdf3cf53d3807a072e52ee6a8a7d3b2e9",
  "data": "2026-12-31",
- "novidades": [
-  "Ajuste de colisao na ponte central."
- ],
- "assinatura": "oOHTJELUwNBwqk6ik74Xrk+ZapNHhKZIGDkHyXK7Hgz5/+dqWYm/pyezRjYMaKaveo6Wl+q1dfgTcJYEwTzJBg=="
+ "novidades": [],
+ "assinatura": "jarXvCWcTW2y7y5uXmQbi1U9PKbK6K3937qIBIvSu/NFpfGSqn0oKR3LnmeHOcdWZ4f/A+XHWAVxgogIXMeJDw=="
 }
