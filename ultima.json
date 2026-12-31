@@ -1,12 +1,12 @@
 {
  "formato": 1,
- "versao": "1.0.36",
- "build": 37,
- "manifesto": "manifestos/1.0.36-37.json",
- "sha256": "596fa9abbed59f697c0f11748a675f7a7dd46d7f7b0acd64ce3b8e4348a4f985",
+ "versao": "1.0.37",
+ "build": 38,
+ "manifesto": "manifestos/1.0.37-38.json",
+ "sha256": "0fa9cd0fdcdf4fd18a5fa2ed9ff981bc493ce4c75f1d278b5224ac505ae1cbad",
  "data": "2026-12-31",
  "novidades": [
-  "Janelas das bancadas, do Escriba, da coleta, da pesca e do corte menores e com imagens mais nítidas."
+  "Ajustes de Spawn e Atributos das Ratazanas."
  ],
- "assinatura": "Hl8HbwPseRYKAtSmrJ+Nd20IDw1YLKmcZqG+hihE939je4MayuKVHmikMnEN3A1lkXSCexhrXN7Iz2eU5cArCA=="
+ "assinatura": "smjo+YQ8GzaOpJvtAA2vMOvr0eXIzakKcuDJG/YcFHYTt8Zbbt1cF7yW7uoaFVRMm0WFKhBsnrXQCrKc9+eSBQ=="
 }
