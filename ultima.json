@@ -1,23 +1,12 @@
 {
  "formato": 1,
- "versao": "1.0.33",
- "build": 34,
- "manifesto": "manifestos/1.0.33-34.json",
- "sha256": "3ad820115959b048a6bbb6e13338b6e177fc407866e256a591ff17eda07d0342",
+ "versao": "1.0.34",
+ "build": 35,
+ "manifesto": "manifestos/1.0.34-35.json",
+ "sha256": "e25f4f45becd70d7688ae2dcea84abebede3e8083c175e872210ff783a3fa77b",
  "data": "2026-12-31",
  "novidades": [
-  "As profissões agora são ensinadas de graça: fale com cada mestre na missão principal e aprenda a habilidade na hora.",
-  "A aba de Habilidades da Ficha ficou organizada, com rolagem própria.",
-  "Bancadas com telas novas e uma Fornalha em Juarze, onde o Minerador faz barras e carvão.",
-  "Nova janela do Escriba: monstros soltam Pergaminhos de Receita, e o de Identificação revela o Dom oculto do equipamento.",
-  "Pesca nova: use iscas, veja o Rank do peixe e clique a cada onda para puxá-lo. Pratos de peixe dão bônus de Inteligência, Força ou Vigor.",
-  "Corte de árvores novo: acerte a barra no verde para render mais madeira.",
-  "Coleta nova: vire as folhas e ache os pares antes do tempo acabar.",
-  "Mineração nova: rochas com Rank, minérios diferentes em Kratto e em Balha e batidas com a picareta.",
-  "A Nira, de Juarze, agora vende Alface, Tomate, Cenoura e Nabo para todas as classes.",
-  "Os NPCs agora compram quase tudo: cada um paga mais pelo que deseja e menos pelo que não quer.",
-  "Nove conjuntos de equipamento ganharam receitas, e lobos, ursos e o Punch soltam materiais novos.",
-  "Pedras de teletransporte: cada personagem ativa as suas, com a cena da primeira visita. A pedra da ponte agora mostra a Ponte de Juarze."
+  "As ratazanas agora só fogem de quem elas veem pela frente: chegue pelas costas ou pelo lado, até correndo."
  ],
- "assinatura": "zt+YE4u1zS7FOJoPnx1maX2dqJbj9BPKwlSz37Ms0xqxmS6uIeUyMxxaz3iAfH29RjHI8p8S+WRaycKvRGTJCw=="
+ "assinatura": "0lf61G4zedJBv9VfllpRtH/+RLfsNT+lckA5IF+DkjcY/A5AOd9MlMoSE1RJ5FvHULxRaDWryE/gN5b45XlCBw=="
 }
