@@ -1,12 +1,14 @@
 {
  "formato": 1,
- "versao": "1.0.24",
- "build": 25,
- "manifesto": "manifestos/1.0.24-25.json",
- "sha256": "9c818e610b309568d2a076d818966daaa04b0a5ec60efd9348a01f9d4c6afc90",
- "data": "2026-12-31",
+ "versao": "1.0.25",
+ "build": 26,
+ "manifesto": "manifestos/1.0.25-26.json",
+ "sha256": "c660b1f6804b82fb00165d074ef99a0e46175fc7840d8e651d64647e50137ad1",
+ "data": "2026-12-30",
  "novidades": [
-  "Corrigidas as piscadas pretas na tela durante o jogo."
+  "Criaturas que fogem agora param por 3 segundos ao levar um golpe e se acalmam se você se afastar.",
+  "O portão de Juarze abre com F para quem está no nível 3 ou mais.",
+  "Criar Fogueira voltou a funcionar e ganhou uma fogueira animada."
  ],
- "assinatura": "I6PO8NdsLsKjPIsvvlMlYLBeKNdzAVpmhZl6+FJigwAuLagNTWvEwFlSwGPm4NR5zzVqDaW3Fyg8em6AZK1/BQ=="
+ "assinatura": "GDA6HEaj5720ELZrWg1PX67WyMMqsjk6CPQKbg2tccUUkOafUqQgRI9AF9harOJk/3R9HZzXoYh26z59PJwACg=="
 }
