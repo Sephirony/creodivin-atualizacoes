@@ -1,10 +1,12 @@
 {
  "formato": 1,
- "versao": "1.0.23",
- "build": 24,
- "manifesto": "manifestos/1.0.23-24.json",
- "sha256": "945e63df5e7fdba62c5cbec3c90229e0d4df24c0e6ce88edc485889ebcbff00b",
+ "versao": "1.0.24",
+ "build": 25,
+ "manifesto": "manifestos/1.0.24-25.json",
+ "sha256": "9c818e610b309568d2a076d818966daaa04b0a5ec60efd9348a01f9d4c6afc90",
  "data": "2026-12-31",
- "novidades": [],
- "assinatura": "UxgI41XGE0LyKvwMaQe+k0YQ7d21h3XZ34hDOIakxnFPnJzrTz/VlTe029MaeUMEHoDHIbd3gx/SoxshtVe2AQ=="
+ "novidades": [
+  "Corrigidas as piscadas pretas na tela durante o jogo."
+ ],
+ "assinatura": "I6PO8NdsLsKjPIsvvlMlYLBeKNdzAVpmhZl6+FJigwAuLagNTWvEwFlSwGPm4NR5zzVqDaW3Fyg8em6AZK1/BQ=="
 }
