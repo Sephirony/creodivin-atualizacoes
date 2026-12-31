@@ -1,12 +1,12 @@
 {
  "formato": 1,
- "versao": "1.0.34",
- "build": 35,
- "manifesto": "manifestos/1.0.34-35.json",
- "sha256": "e25f4f45becd70d7688ae2dcea84abebede3e8083c175e872210ff783a3fa77b",
+ "versao": "1.0.35",
+ "build": 36,
+ "manifesto": "manifestos/1.0.35-36.json",
+ "sha256": "a4e8b8fbd524bb9f7c384685d71204729c90a6ef3b6ed6649f930b32600dbf09",
  "data": "2026-12-31",
  "novidades": [
-  "As ratazanas agora só fogem de quem elas veem pela frente: chegue pelas costas ou pelo lado, até correndo."
+  "Coleta com imagens mais nítidas e menos folhas nos Ranks baixos: 6 em D e C, 8 em B e A e 10 em S."
  ],
- "assinatura": "0lf61G4zedJBv9VfllpRtH/+RLfsNT+lckA5IF+DkjcY/A5AOd9MlMoSE1RJ5FvHULxRaDWryE/gN5b45XlCBw=="
+ "assinatura": "hGLHAsdroDa9gvaxpg33lyF04EasDgprPJKhM5a70oWngcu738MyDr8lLbnz4+aJ5bmgQDToadbtUsRRQACYBQ=="
 }
