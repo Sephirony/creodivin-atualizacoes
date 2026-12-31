@@ -1,14 +1,13 @@
 {
  "formato": 1,
- "versao": "1.0.25",
- "build": 26,
- "manifesto": "manifestos/1.0.25-26.json",
- "sha256": "c660b1f6804b82fb00165d074ef99a0e46175fc7840d8e651d64647e50137ad1",
+ "versao": "1.0.26",
+ "build": 27,
+ "manifesto": "manifestos/1.0.26-27.json",
+ "sha256": "27b278ba56eb00ef58df1b6dd40327baa9783459d4912692ba1a4db7e47258fc",
  "data": "2026-12-30",
  "novidades": [
-  "Criaturas que fogem agora param por 3 segundos ao levar um golpe e se acalmam se você se afastar.",
-  "O portão de Juarze abre com F para quem está no nível 3 ou mais.",
-  "Criar Fogueira voltou a funcionar e ganhou uma fogueira animada."
+  "Balanceamento nos Goblins.",
+  "Colisão no Sul de Kratto corigida."
  ],
- "assinatura": "GDA6HEaj5720ELZrWg1PX67WyMMqsjk6CPQKbg2tccUUkOafUqQgRI9AF9harOJk/3R9HZzXoYh26z59PJwACg=="
+ "assinatura": "32A9ZVz+pU6uEmyXsgF06gK/8dpDyqJnntt/B8ozKLIXj1jkzU8pzqaM9+L1HPg2N+YCRkl0lvkn4iNRIAZBBQ=="
 }
