@@ -1,20 +1,23 @@
 {
  "formato": 1,
- "versao": "1.0.32",
- "build": 33,
- "manifesto": "manifestos/1.0.32-33.json",
- "sha256": "e72d7485df86d3f65ec747e0f4249fc1cb7233364c3913de0496124520a2e21b",
+ "versao": "1.0.33",
+ "build": 34,
+ "manifesto": "manifestos/1.0.33-34.json",
+ "sha256": "3ad820115959b048a6bbb6e13338b6e177fc407866e256a591ff17eda07d0342",
  "data": "2026-12-31",
  "novidades": [
-  "O jogo está mais leve perto dos rios e em lugares iluminados à tarde e à noite.",
-  "Minérios, barras, madeiras, carnes, couros, frutas e materiais de monstros não são mais vendidos nas lojas: consiga por drop, ofício ou criação.",
-  "Vegetais e Água Purificada agora têm limite diário de compra.",
-  "Descansar ficou muito mais rápido: sente-se fora de combate para recuperar vida e mana.",
-  "Toda refeição agora cura aos poucos.",
-  "Morrer agora custa 5% da EXP acumulada, e você volta com metade da vida e da mana.",
-  "A Penalidade do Shinigami agora é de −25% de XP por 10 minutos.",
-  "Novos horários: manhã às 4h, tarde às 13h e noite às 19h. O dia dura 24 minutos.",
-  "As Runas de Afiação e Proteção (II, III e IV) não são mais vendidas: agora só podem ser criadas no Escriba."
+  "As profissões agora são ensinadas de graça: fale com cada mestre na missão principal e aprenda a habilidade na hora.",
+  "A aba de Habilidades da Ficha ficou organizada, com rolagem própria.",
+  "Bancadas com telas novas e uma Fornalha em Juarze, onde o Minerador faz barras e carvão.",
+  "Nova janela do Escriba: monstros soltam Pergaminhos de Receita, e o de Identificação revela o Dom oculto do equipamento.",
+  "Pesca nova: use iscas, veja o Rank do peixe e clique a cada onda para puxá-lo. Pratos de peixe dão bônus de Inteligência, Força ou Vigor.",
+  "Corte de árvores novo: acerte a barra no verde para render mais madeira.",
+  "Coleta nova: vire as folhas e ache os pares antes do tempo acabar.",
+  "Mineração nova: rochas com Rank, minérios diferentes em Kratto e em Balha e batidas com a picareta.",
+  "A Nira, de Juarze, agora vende Alface, Tomate, Cenoura e Nabo para todas as classes.",
+  "Os NPCs agora compram quase tudo: cada um paga mais pelo que deseja e menos pelo que não quer.",
+  "Nove conjuntos de equipamento ganharam receitas, e lobos, ursos e o Punch soltam materiais novos.",
+  "Pedras de teletransporte: cada personagem ativa as suas, com a cena da primeira visita. A pedra da ponte agora mostra a Ponte de Juarze."
  ],
- "assinatura": "w/ts9uvAhR2bGr4NxaZUZjHpQ0udw+kC54bOl2MgFZj04M+WS+kJD+O+9l4az5x9c8n8rvURdbndqvvTU2j0Cg=="
+ "assinatura": "zt+YE4u1zS7FOJoPnx1maX2dqJbj9BPKwlSz37Ms0xqxmS6uIeUyMxxaz3iAfH29RjHI8p8S+WRaycKvRGTJCw=="
 }
