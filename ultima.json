@@ -1,12 +1,12 @@
 {
  "formato": 1,
- "versao": "1.0.39",
- "build": 40,
- "manifesto": "manifestos/1.0.39-40.json",
- "sha256": "38d7580a84cba6a87aa5354ceac126eb807d5cf00a6b75cb79ed45d2cd20c170",
+ "versao": "1.0.40",
+ "build": 41,
+ "manifesto": "manifestos/1.0.40-41.json",
+ "sha256": "61c66fc23dd353ff5d1586fad9480f86eb8a7dc61096e1eb2cd8d744dab504df",
  "data": "2026-12-31",
  "novidades": [
-  "Minimapa novo: coordenadas, horário e clima agora ficam numa placa presa a ele. Clique na placa para copiar as coordenadas."
+  "Updates nas lojas."
  ],
- "assinatura": "DIW+JzuVyzgt8gbjXSHWx8OGN7WHr4mqD8bVi11Ti1LK8rTx/4yHNnZ7LmFv/gFJQdyuDaehWqXN9/W+TiSBDQ=="
+ "assinatura": "BvyY7/ND+EyW8K+HYP/od4IZSZ4XY4LLbukjktH4yT0e8qaJww7A3OFwJ7KRPv6hldGmVxrwRHjKfx4UU3ceCw=="
 }
