@@ -1,13 +1,10 @@
 {
  "formato": 1,
- "versao": "1.0.22",
- "build": 23,
- "manifesto": "manifestos/1.0.22-23.json",
- "sha256": "4d4a444cf7ea5709d69557c649fcdc54dea85f73ae8c896cd943b25321f3e475",
+ "versao": "1.0.23",
+ "build": 24,
+ "manifesto": "manifestos/1.0.23-24.json",
+ "sha256": "945e63df5e7fdba62c5cbec3c90229e0d4df24c0e6ce88edc485889ebcbff00b",
  "data": "2026-12-31",
- "novidades": [
-  "Ajuste de Spawns ao Sul de Kratto.",
-  "O mapa está pronto para receber áreas com novos biomas."
- ],
- "assinatura": "yKlU925MzfeSWPKxxZ+k7vNLQBCL0rJ/YNJ045Jzrha4JT7UI8qWT2KoFmeHseK5gtQzdLybuSy0vmCG5pJtAg=="
+ "novidades": [],
+ "assinatura": "UxgI41XGE0LyKvwMaQe+k0YQ7d21h3XZ34hDOIakxnFPnJzrTz/VlTe029MaeUMEHoDHIbd3gx/SoxshtVe2AQ=="
 }
