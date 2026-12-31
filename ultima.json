@@ -1,13 +1,12 @@
 {
  "formato": 1,
- "versao": "1.0.26",
- "build": 27,
- "manifesto": "manifestos/1.0.26-27.json",
- "sha256": "27b278ba56eb00ef58df1b6dd40327baa9783459d4912692ba1a4db7e47258fc",
- "data": "2026-12-30",
+ "versao": "1.0.27",
+ "build": 28,
+ "manifesto": "manifestos/1.0.27-28.json",
+ "sha256": "8e0b6ea4ad9f7fb1e617a9c0b206730b2944acb37fbf349e1477f077636db810",
+ "data": "2026-12-31",
  "novidades": [
-  "Balanceamento nos Goblins.",
-  "Colisão no Sul de Kratto corigida."
+  "Ajuste de colisao na ponte central."
  ],
- "assinatura": "32A9ZVz+pU6uEmyXsgF06gK/8dpDyqJnntt/B8ozKLIXj1jkzU8pzqaM9+L1HPg2N+YCRkl0lvkn4iNRIAZBBQ=="
+ "assinatura": "oOHTJELUwNBwqk6ik74Xrk+ZapNHhKZIGDkHyXK7Hgz5/+dqWYm/pyezRjYMaKaveo6Wl+q1dfgTcJYEwTzJBg=="
 }
