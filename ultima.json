@@ -1,15 +1,13 @@
 {
  "formato": 1,
- "versao": "1.0.20",
- "build": 21,
- "manifesto": "manifestos/1.0.20-21.json",
- "sha256": "02c92fc811fd33d81716c22dfd37e3e4edbb18d4aa853bbce7c50161233d6960",
+ "versao": "1.0.21",
+ "build": 22,
+ "manifesto": "manifestos/1.0.21-22.json",
+ "sha256": "0bafe700f241300a1de84d70c541c36683b9ec12b1bcb5f016a6074affc895e5",
  "data": "2026-12-31",
  "novidades": [
-  "Corrigido o erro que travava a mochila quando havia um item desativado.",
-  "Itens caídos no chão agora aparecem sem moldura.",
-  "Kits do Aventureiro, de Ferro e de Ouro com ícones novos; as peças antigas são trocadas sozinhas.",
-  "Peças refinadas voltam a contar no bônus do conjunto."
+  "Os mercados agora podem negociar as poções e os materiais novos.",
+  "Mudanças de bioma ao norte de Kratto."
  ],
- "assinatura": "PtUB7TPt2HCG2cz35/Ovf7WmfvIzoFGPpaFgBCXEPKmGT9/tHDDU9NrXWQeKn1mjzJNUX5A6wKzn+k0wVQFwAQ=="
+ "assinatura": "W9OyeHPCyum2l7axe+XSNbo+LxgoZktYJsahYVc8yRvPLpGstDA9HHlUudVcM7f1+2DKE43oJ8p7NnJaRzgrAA=="
 }
