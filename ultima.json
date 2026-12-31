@@ -1,10 +1,20 @@
 {
  "formato": 1,
- "versao": "1.0.31",
- "build": 32,
- "manifesto": "manifestos/1.0.31-32.json",
- "sha256": "8bd506a27c2cd7bf431cac2b0483129cbda753b087fb55a6c2a65474f0a83d7a",
+ "versao": "1.0.32",
+ "build": 33,
+ "manifesto": "manifestos/1.0.32-33.json",
+ "sha256": "e72d7485df86d3f65ec747e0f4249fc1cb7233364c3913de0496124520a2e21b",
  "data": "2026-12-31",
- "novidades": [],
- "assinatura": "131YcSqqGlNntj5uOB7ZeD1v6nTutKWdD7P0oQ5+l/doEXayx8FS67UhgtTmHG/we8anYiyzGEc2O6OvfkRPDg=="
+ "novidades": [
+  "O jogo está mais leve perto dos rios e em lugares iluminados à tarde e à noite.",
+  "Minérios, barras, madeiras, carnes, couros, frutas e materiais de monstros não são mais vendidos nas lojas: consiga por drop, ofício ou criação.",
+  "Vegetais e Água Purificada agora têm limite diário de compra.",
+  "Descansar ficou muito mais rápido: sente-se fora de combate para recuperar vida e mana.",
+  "Toda refeição agora cura aos poucos.",
+  "Morrer agora custa 5% da EXP acumulada, e você volta com metade da vida e da mana.",
+  "A Penalidade do Shinigami agora é de −25% de XP por 10 minutos.",
+  "Novos horários: manhã às 4h, tarde às 13h e noite às 19h. O dia dura 24 minutos.",
+  "As Runas de Afiação e Proteção (II, III e IV) não são mais vendidas: agora só podem ser criadas no Escriba."
+ ],
+ "assinatura": "w/ts9uvAhR2bGr4NxaZUZjHpQ0udw+kC54bOl2MgFZj04M+WS+kJD+O+9l4az5x9c8n8rvURdbndqvvTU2j0Cg=="
 }
