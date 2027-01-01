@@ -1,12 +1,32 @@
 {
  "formato": 1,
- "versao": "1.0.50",
- "build": 51,
- "manifesto": "manifestos/1.0.50-51.json",
- "sha256": "e83dd1dfb709b1a389af8fbbbcea10571cd48b0b3b803d60a48be37b01717f80",
+ "versao": "1.0.51",
+ "build": 52,
+ "manifesto": "manifestos/1.0.51-52.json",
+ "sha256": "dc8d57933f7d6038c776d07f91e565fb1a9f3814fe93945b1b44dce6bc92378a",
  "data": "2027-01-01",
  "novidades": [
-  "Update en skills."
+  "Entregas do quadro corrigidas: retire a Encomenda com a Gabi e leve ao destinatário, marcado com ! verde.",
+  "Novo item de quest: Encomenda.",
+  "Aviso no topo da tela sempre que você recebe um item.",
+  "Nova missão secundária: fale com Godenai, na Guilda, a partir do nível 7.",
+  "Novas imbuições de arma: Raio, Gelo, Água, Terra, Vento, Sombras e Luz.",
+  "Consumíveis podem curar por segundo, tratar mais males, dar bônus temporários e abrir caixas de itens.",
+  "Criação de personagem com quatro clãs: Vigília Celestial, Legião do Araripe, Os Renegados e Exos.",
+  "Novo começo: você nasce no quarto do seu clã, na taberna, com uma primeira missão e uma cutscene próprias.",
+  "O set inicial agora vem no Kit do Aventureiro, guardado no baú do quarto.",
+  "Brasões das quatro facções na criação de personagem.",
+  "A ficha do personagem agora usa a cor da sua facção e mostra o brasão dela no cabeçalho.",
+  "Retrato do personagem em alta resolução na ficha e no HUD, com um fundo para cada classe.",
+  "O Vigor agora é representado por um coração verde.",
+  "Retratos do grupo em alta resolução, com o fundo da classe e molduras de Ranking redesenhadas.",
+  "Barras de HP e MP em tubos de vidro: o líquido balança ao levar dano, curar ou gastar mana.",
+  "Novo menu Ranking, abaixo do HUD: individual e por facção, atualizado às 07:00 do jogo.",
+  "Quests de Evento (cor roxa): acontecem sozinhas e entram na barra de quests quando você está na área.",
+  "Evento O Porco Dourado: a cada 2 ou 3 noites, perto de Kratto. Entregue os espólios a Garrick.",
+  "Evento O Lobo da Madrugada: na primeira noite depois de 100 lobos derrotados na Floresta Araripe.",
+  "Evento Um Portal Multiversal: três aventureiros juntos perto de uma Runa Mística abrem o portal. Vença as três ondas de Slimes Ácidos.",
+  "Itens novos: Máscara de Porco Dourada, Presa do Lobo da Madrugada e Fragmento de Runa Multiversal."
  ],
- "assinatura": "/9GmWbuwP5ns7ZlWgATnJrh9sVu4KezGVXp12GySvClNgIMU6w/Tn8mCTEPFrTMLf6z72NqoK56jLtKveeG1Bg=="
+ "assinatura": "6NaazR1TwJiEfRj+F+bIS5Yu/RF0T2SBIuvYetGS+E6dzb3TCn16BopJYoqu4z0vrLJWXMgP6x6YwgXOnXzQCQ=="
 }
