@@ -1,13 +1,13 @@
 {
  "formato": 1,
- "versao": "1.0.41",
- "build": 42,
- "manifesto": "manifestos/1.0.41-42.json",
- "sha256": "f44af45c00cc87024ed5bd9d0cbed55011bda010c46aad669751bf6726ddf558",
+ "versao": "1.0.42",
+ "build": 43,
+ "manifesto": "manifestos/1.0.42-43.json",
+ "sha256": "c1e1a03932dc317e8819ca90e975fc5240ad7ac0bb1007e0150ca5aa20c11fab",
  "data": "2026-12-31",
  "novidades": [
-  "Update nas plantações.",
-  "Ponte de Juarze."
+  "Ponte nova sobre o rio em Juarze, no lugar da antiga.",
+  "Fontes e Pontes."
  ],
- "assinatura": "ZFpHoyFm54Ppk99Rh3M5QMVXfT/LRuxan4YXALUsXlwAe25007EYZO6gJSPFOuInjW5RUVp4hSlVvL70naZ/Dw=="
+ "assinatura": "tPzxCUtXXIhTN+6vCppH6M3qk6fblCq7nTlyR7CezNqHcdX+sBE0b38d12J7NVZtFoUOLyPXgmck3K7UdCM5Bw=="
 }
