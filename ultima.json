@@ -1,10 +1,16 @@
 {
  "formato": 1,
- "versao": "1.0.43",
- "build": 44,
- "manifesto": "manifestos/1.0.43-44.json",
- "sha256": "71ca3fd99d1cdc60d152840996cc6e487ec5dc3d01c25ab0792643d67045f57d",
+ "versao": "1.0.44",
+ "build": 45,
+ "manifesto": "manifestos/1.0.44-45.json",
+ "sha256": "ffdd6f3fbb8271afb0d2daba414a04dde64f4ae8d7ce858d07c56679860541b9",
  "data": "2026-12-31",
- "novidades": [],
- "assinatura": "sgqrFNgEz0qKyTZUGEHRANLjFc5IQU1YgfVX7L3gxzJxwDX42i/IM6e3HiuIStJlnSw9BbzZxqVNJ6lf2cxDAw=="
+ "novidades": [
+  "Herbolista de cara nova: Broto Curativo agora é plantado e cura em pulsos.",
+  "Espinhos de Rosa virou uma raiz que ataca os inimigos por perto.",
+  "Névoa de Pólen agora é tóxica e pode envenenar.",
+  "O combo do cajado do Herbolista usa sementes, cada uma com seu efeito.",
+  "Mão Verde: descanse ao lado de árvores e arbustos para ganhar sementes."
+ ],
+ "assinatura": "9EdgPWmkGGwAsBUPwkZ63z3yiYkrWUgbv3SmR6dxkz0Yq0hxrGZ2CsDfg2QynQLMNv9wGx+FhJeYnk9L6blQBA=="
 }

@@ -1,8 +1,0 @@
-{
- "versao": "1.0.39",
- "build": 40,
- "data": "2026-12-31",
- "novidades": [
-  "Minimapa novo: coordenadas, horário e clima agora ficam numa placa presa a ele. Clique na placa para copiar as coordenadas."
- ]
-}
