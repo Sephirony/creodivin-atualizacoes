@@ -1,13 +1,12 @@
 {
  "formato": 1,
- "versao": "1.0.45",
- "build": 46,
- "manifesto": "manifestos/1.0.45-46.json",
- "sha256": "7ecdd17177a7d1b22703894f2c0eafeed79f383a6467655543ed62ebc83accb3",
+ "versao": "1.0.46",
+ "build": 47,
+ "manifesto": "manifestos/1.0.46-47.json",
+ "sha256": "7fb81c70cb8f649dbe59f42d6777e86ec69ff7ca4a5d5e278cb752ec37ad9524",
  "data": "2026-12-31",
  "novidades": [
-  "A planta do Broto Curativo agora fica visível até o fim da skill.",
-  "A planta do Broto Curativo não encolhe mais depois de cada cura."
+  "Acampamentos goblins: derrote todos os goblins para poder destruir as tendas, agora com barra de vida."
  ],
- "assinatura": "pC3xUOP1WAj/qh++5bgWzfzKVObbGmrcPLDN8/p67viiEoMkUNO2hQus7MbfZUmCXkYBrcuVw8fE/t11bn5SDw=="
+ "assinatura": "wLJUlWu6fIrVMOxYZPgPbjf1p7J2iFQWFvpmfduvM1JQmjst1zdkZizEP9CqU2x0sre45XXj/zXw3IBdpe+iBw=="
 }
