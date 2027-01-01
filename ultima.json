@@ -1,12 +1,12 @@
 {
  "formato": 1,
- "versao": "1.0.46",
- "build": 47,
- "manifesto": "manifestos/1.0.46-47.json",
- "sha256": "7fb81c70cb8f649dbe59f42d6777e86ec69ff7ca4a5d5e278cb752ec37ad9524",
+ "versao": "1.0.47",
+ "build": 48,
+ "manifesto": "manifestos/1.0.47-48.json",
+ "sha256": "8702a83d5ea018889a8296574582a16fa2b107daa5eea589f0716511433fa616",
  "data": "2026-12-31",
  "novidades": [
-  "Acampamentos goblins: derrote todos os goblins para poder destruir as tendas, agora com barra de vida."
+  "Balanceamento dos Mobs."
  ],
- "assinatura": "wLJUlWu6fIrVMOxYZPgPbjf1p7J2iFQWFvpmfduvM1JQmjst1zdkZizEP9CqU2x0sre45XXj/zXw3IBdpe+iBw=="
+ "assinatura": "1BZUmWZHtEXHbh2mag5fd+VMlZpDD2QRRV6NEjTnCV24R1uk/U+gRLMcCBMTn2B5jBkhalkhy5A+GnXA8TL7Bg=="
 }
