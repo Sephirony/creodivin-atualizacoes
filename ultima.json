@@ -1,12 +1,14 @@
 {
  "formato": 1,
- "versao": "1.0.48",
- "build": 49,
- "manifesto": "manifestos/1.0.48-49.json",
- "sha256": "3d3b073f8961444c3d34a2e2859f098341af5cd1ab8bff86f3ad4f7236ba1821",
+ "versao": "1.0.49",
+ "build": 50,
+ "manifesto": "manifestos/1.0.49-50.json",
+ "sha256": "772947950fa99f1c28dc6d685a647cf634c427c7112b33625ca0c27bc47a312f",
  "data": "2026-12-31",
  "novidades": [
-  "Adicionada a guarita da ponte entre as cidades."
+  "Corrigido o chão que podia piscar em alguns lugares do mapa.",
+  "Ajuste de assets.",
+  "Ajuste de spawns de Ratos."
  ],
- "assinatura": "8y0jEfMAq2Cve8ryqTY+mdwKi3FzHN/v3iCFTEYP2C9wPy87P4hI37O6fnJJcj49ARAQ0W0HoT7pi28cFGaqDQ=="
+ "assinatura": "q7nti4S4WDXTra3QQ6e9TZtMoKwpX1prwYRwIc/qoszoj2JAmUr6QxdMQf53ZJwthjh0cpTLRgePKL9nL2W1Dw=="
 }
