@@ -1,12 +1,13 @@
 {
  "formato": 1,
- "versao": "1.0.40",
- "build": 41,
- "manifesto": "manifestos/1.0.40-41.json",
- "sha256": "61c66fc23dd353ff5d1586fad9480f86eb8a7dc61096e1eb2cd8d744dab504df",
+ "versao": "1.0.41",
+ "build": 42,
+ "manifesto": "manifestos/1.0.41-42.json",
+ "sha256": "f44af45c00cc87024ed5bd9d0cbed55011bda010c46aad669751bf6726ddf558",
  "data": "2026-12-31",
  "novidades": [
-  "Updates nas lojas."
+  "Update nas plantações.",
+  "Ponte de Juarze."
  ],
- "assinatura": "BvyY7/ND+EyW8K+HYP/od4IZSZ4XY4LLbukjktH4yT0e8qaJww7A3OFwJ7KRPv6hldGmVxrwRHjKfx4UU3ceCw=="
+ "assinatura": "ZFpHoyFm54Ppk99Rh3M5QMVXfT/LRuxan4YXALUsXlwAe25007EYZO6gJSPFOuInjW5RUVp4hSlVvL70naZ/Dw=="
 }
