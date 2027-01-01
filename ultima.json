@@ -1,12 +1,12 @@
 {
  "formato": 1,
- "versao": "1.0.47",
- "build": 48,
- "manifesto": "manifestos/1.0.47-48.json",
- "sha256": "8702a83d5ea018889a8296574582a16fa2b107daa5eea589f0716511433fa616",
+ "versao": "1.0.48",
+ "build": 49,
+ "manifesto": "manifestos/1.0.48-49.json",
+ "sha256": "3d3b073f8961444c3d34a2e2859f098341af5cd1ab8bff86f3ad4f7236ba1821",
  "data": "2026-12-31",
  "novidades": [
-  "Balanceamento dos Mobs."
+  "Adicionada a guarita da ponte entre as cidades."
  ],
- "assinatura": "1BZUmWZHtEXHbh2mag5fd+VMlZpDD2QRRV6NEjTnCV24R1uk/U+gRLMcCBMTn2B5jBkhalkhy5A+GnXA8TL7Bg=="
+ "assinatura": "8y0jEfMAq2Cve8ryqTY+mdwKi3FzHN/v3iCFTEYP2C9wPy87P4hI37O6fnJJcj49ARAQ0W0HoT7pi28cFGaqDQ=="
 }
