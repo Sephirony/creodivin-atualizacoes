@@ -1,0 +1,9 @@
+{
+ "versao": "1.0.45",
+ "build": 46,
+ "data": "2026-12-31",
+ "novidades": [
+  "A planta do Broto Curativo agora fica visível até o fim da skill.",
+  "A planta do Broto Curativo não encolhe mais depois de cada cura."
+ ]
+}

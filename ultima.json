@@ -1,16 +1,13 @@
 {
  "formato": 1,
- "versao": "1.0.44",
- "build": 45,
- "manifesto": "manifestos/1.0.44-45.json",
- "sha256": "ffdd6f3fbb8271afb0d2daba414a04dde64f4ae8d7ce858d07c56679860541b9",
+ "versao": "1.0.45",
+ "build": 46,
+ "manifesto": "manifestos/1.0.45-46.json",
+ "sha256": "7ecdd17177a7d1b22703894f2c0eafeed79f383a6467655543ed62ebc83accb3",
  "data": "2026-12-31",
  "novidades": [
-  "Herbolista de cara nova: Broto Curativo agora é plantado e cura em pulsos.",
-  "Espinhos de Rosa virou uma raiz que ataca os inimigos por perto.",
-  "Névoa de Pólen agora é tóxica e pode envenenar.",
-  "O combo do cajado do Herbolista usa sementes, cada uma com seu efeito.",
-  "Mão Verde: descanse ao lado de árvores e arbustos para ganhar sementes."
+  "A planta do Broto Curativo agora fica visível até o fim da skill.",
+  "A planta do Broto Curativo não encolhe mais depois de cada cura."
  ],
- "assinatura": "9EdgPWmkGGwAsBUPwkZ63z3yiYkrWUgbv3SmR6dxkz0Yq0hxrGZ2CsDfg2QynQLMNv9wGx+FhJeYnk9L6blQBA=="
+ "assinatura": "pC3xUOP1WAj/qh++5bgWzfzKVObbGmrcPLDN8/p67viiEoMkUNO2hQus7MbfZUmCXkYBrcuVw8fE/t11bn5SDw=="
 }
